@@ -18,6 +18,7 @@ body{
 }
 #stage{
   width:var(--w); height:var(--h); position:relative; overflow:hidden;
+  flex-shrink:0;
   background:
     radial-gradient(125% 92% at 50% 44%, rgba(4,7,18,0) 38%, rgba(4,7,18,.52) 100%),
     linear-gradient(180deg, rgba(5,9,22,.46) 0%, rgba(5,9,22,.18) 34%, rgba(5,9,22,.34) 100%),
