@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HomeStation</string>
+    <string name="media_service">HomeStation media</string>
+    <string name="bubble_service">HomeStation back button</string>
+    <string name="bubble_service_desc">Shows a floating HomeStation button so you can return to the dashboard.</string>
+</resources>

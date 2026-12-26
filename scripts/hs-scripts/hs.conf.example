@@ -1,0 +1,15 @@
+# HomeStation public optional runtime config.
+# Installed to /data/adb/homestation-public/hs.conf
+#
+# PANEL_MATCH:
+#   Empty  = treat any extra display with more than one DisplayDeviceInfo as real
+#   Value  = require this substring in `dumpsys display` (verified OnePlus 7T example: H215P)
+PANEL_MATCH=
+
+# Charge limit is OFF unless /data/adb/homestation-public/charge-limit.on exists.
+CHARGE_HI=65
+CHARGE_LO=55
+
+# 93 audio observer match strings. Verified Topping DX3 Pro+ case:
+DAC_USB_KEY=DX3
+DAC_CARD_ID=Pro

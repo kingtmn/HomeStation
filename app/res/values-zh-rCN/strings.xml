@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HomeStation</string>
+    <string name="media_service">HomeStation 媒体</string>
+    <string name="bubble_service">HomeStation 返回浮标</string>
+    <string name="bubble_service_desc">显示悬浮返回按钮，便于从其他应用回到仪表盘。</string>
+</resources>

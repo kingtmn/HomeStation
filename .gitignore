@@ -1,0 +1,56 @@
+# Build outputs
+app/build/
+**/build/
+*.apk
+*.ap_
+*.aab
+*.idsig
+*.dex
+*.class
+*.jar
+
+# Signing material (never commit)
+*.jks
+*.keystore
+*.p12
+*.pem
+keystore.properties
+signing.properties
+
+# Local SDK / toolchains
+.tools/
+local.properties
+sdk/
+toolchains/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs, dumps, diagnostics
+*.log
+*.hb
+*.lock
+ui.xml
+uiautomator*.xml
+*.pcap
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Private / original experiment leftovers
+_Private-Audit/
+apk/
+截图/
+工具脚本/
+构建记录/
+scripts-历史留档/
+
+# Secrets
+.env
+cookies.txt
+*.secret
