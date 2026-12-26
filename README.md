@@ -54,7 +54,7 @@ Verified daily-driver hardware for the private build:
 
 | Part | What was used |
 |---|---|
-| Phone | OnePlus 7T, Snapdragon 855+, 8 GB / 256 GB |
+| Phone | OnePlus 7T (1+7T), Snapdragon 855+, 8 GB / 256 GB |
 | System | LineageOS 24 / Android 17, Magisk |
 | Dock | USB-C dock with HDMI, USB, and power |
 | Display | 21.5" 1920×1080 touch monitor |

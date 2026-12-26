@@ -53,7 +53,7 @@ HomeStation 把闲置 Android 手机变成触摸仪表盘和扩展坞工作站�
 
 | 部件 | 实际使用 |
 |---|---|
-| 手机 | OnePlus 7T，骁龙 855+，8 GB / 256 GB |
+| 手机 | OnePlus 7T（1+7T），骁龙 855+，8 GB / 256 GB |
 | 系统 | LineageOS 24 / Android 17，Magisk |
 | 扩展坞 | 带 HDMI、USB 和供电的 USB-C 坞 |
 | 显示器 | 21.5 英寸 1920×1080 触摸屏 |
