@@ -9,7 +9,7 @@ A standalone workstation.
 The phone cost CNY 170 (roughly US$24). The display, dock, DAC and other peripherals are not included in that $24.
 
 **Local preview:** clone this repo and open [`demo/index.html`](demo/index.html) in a browser.  
-**Online preview:** not published yet. GitHub source pages cannot run the demo.  
+**Online preview:** [Browser Demo](https://kingtmn.github.io/HomeStation/)  
 [简体中文](README.zh-CN.md)
 
 ![Dashboard demo screenshot](docs/images/dashboard-demo.png)

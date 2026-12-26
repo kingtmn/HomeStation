@@ -9,7 +9,7 @@
 手机购入价为人民币 170 元（约合 24 美元）。显示器、扩展坞、DAC 和其他外设都不包含在这 24 美元里。
 
 **本地预览：** 克隆本仓库后，用浏览器打开 [`demo/index.html`](demo/index.html)。  
-**在线预览：** 尚未部署。GitHub 源码页不能直接运行这个演示。  
+**在线预览：** [在线演示](https://kingtmn.github.io/HomeStation/)  
 [English](README.md)
 
 ![仪表盘演示截图](docs/images/dashboard-demo.png)

@@ -4,7 +4,7 @@
 
 Local preview: open `demo/index.html` in a browser. Relative paths are used so the folder can live under a future GitHub Pages project path. Add `?lang=en` or `?lang=zh-CN` to force a language.
 
-Online preview is not published yet. A GitHub source page will not run the demo.
+Online preview: [https://kingtmn.github.io/HomeStation/](https://kingtmn.github.io/HomeStation/)
 
 ## Level 2 — Basic Android
 
